@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Язык программирования Kotlin</title>
+    <link href="../bootstrap/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">Языки программирования</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../languages.html">Языки</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-4">
+        <div class="row">
+            <div class="col-12">
+                <h1>Язык программирования Kotlin</h1>
+            </div>
+        </div>
+    
+        <div class="row">
+            <div class="col-12">
+                <a href="../languages.html">Назад к списку</a>
+                <span class="mx-3"></span>
+                <a href="../languages.html" class="btn btn-primary">Назад</a>
+            </div>
+        </div>
+    
+        <div class="row mt-4">
+            <div class="col-12">
+                <h2>Краткое описание</h2>
+                <p>Kotlin — это статически типизированный язык программирования, работающий поверх Java Virtual Machine (JVM). Разработан компанией JetBrains.</p>
+                <p>Ключевые особенности Kotlin:</p>
+                <ul>
+                    <li>Полная совместимость с Java</li>
+                    <li>Лаконичный и выразительный синтаксис</li>
+                    <li>Null-безопасность (защита от NullPointerException)</li>
+                    <li>Поддержка функционального программирования</li>
+                    <li>Официальный язык для разработки под Android</li>
+                </ul>
+            </div>
+        </div>
+    
+        <div class="row mt-4">
+            <div class="col-12">
+                <h2>Пример исходного кода</h2>
+                <pre><code>fun main() {
+        println("Привет, Kotlin!")
+        
+        val name = "мир"
+        val greeting = "Привет, $name!"
+        
+        // Функция высшего порядка
+        val numbers = listOf(1, 2, 3, 4, 5)
+        val evenNumbers = numbers.filter { it % 2 == 0 }
+        
+        println(greeting)
+        println("Чётные числа: $evenNumbers")
+    }</code></pre>
+            </div>
+        </div>
+    </div>
+    
+    <script src="../bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
